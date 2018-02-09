@@ -1,6 +1,4 @@
-Welcome to the web_api wiki!
-
-http://sitename/api/v1/
+URL           http://sitename/api/v1/
 
 # Available queries:
 
