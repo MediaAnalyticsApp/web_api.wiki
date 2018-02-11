@@ -16,7 +16,7 @@ show all      GET /pages.json
 show :id      GET /pages/1.json  
 create        POST /pages.json  
 update        PATCH/PUT /pages/1.json  
-destroy       DELETE /pages/1.json
+destroy       DELETE /pages/1.json  
 show_by_date  GET /pages.json?start_date='DATE_PARAMS1'&end_date='DATE_PARAMS2'  
 #### !!! параметры запроса должны быть от начала дня первой даты до конца второй даты   
 пример запроса    
