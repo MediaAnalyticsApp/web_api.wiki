@@ -1,6 +1,9 @@
 # API
 
-URL           http://sitename/api/v1/
+URL           https://divine-metric.herokuapp.com/api/v1/
+
+# Пример qurl запроса 
+curl -X GET http://divine-metric.herokuapp.com/api/v1/pages.json -H 'Authorization: Token 85b34b33e430d9f1dc5fb8e1646f0dbf'
 
 # Available queries:
 
